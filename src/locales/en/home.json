@@ -1,0 +1,34 @@
+{
+  "hero": {
+    "title": "Products fits your needs.",
+    "styledTitle": "your needs.",
+    "description": "I’m Rawand Abuhasneh, a frontend developer focused on building engaging, scalable interfaces.",
+    "selectedWork": "See Selected Work",
+    "story":"See Achievements",
+    "stat": "years making things"
+  },
+  "cta": {
+    "title": "Let’s build your next",
+    "styledTitle": "interface.",
+    "description": "Hiring for a frontend role or need help on a project? I’d love to hear about it.",
+    "button": "Get in Touch"
+  },
+  "whatIDo": {
+    "title": "What do I do",
+    "subtitle": "Frontend, done carefully.",
+    "services": {
+      "productInterfaces": {
+        "title": "Product Interfaces",
+        "description": "Responsive, component-driven UIs in React and TypeScript, built to be easy to maintain and evolve."
+      },
+      "designSystems": {
+        "title": "Design Systems",
+        "description": "Reusable components, consistent styling, and scalable UI architecture that keeps products cohesive."
+      },
+      "performance": {
+        "title": "Performance & Quality",
+        "description": "Accessible, responsive, and optimized experiences with attention to performance, usability, and clean code."
+      }
+    }
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "navigation": {
+    "journey": "رحلتي",
+    "projects": "المشاريع",
+    "about": "نبذة",
+    "contact": "تواصل الان",
+    "Rawand Abuhasneh": "روند أبو حسنة",
+    "RA": "رأ"
+  },
+
+  "footer": {
+    "bio": "مطوّر واجهات أمامية في عمّان، الأردن. أعمل على بناء منتجات هادئة ومدروسة تجمع بين البرمجة والتصميم والتجربة والناس.",
+    "thanksForPlaying": "شكرًا على التجربة ·",
+    "continue": "نكمل؟"
+  },
+  "about": {
+    "toolkit": {
+      "sectionTitle": "مجموعة الأدوات",
+      "sectionSubtitle": "التقنيات التي أعمل بها.",
+      "languages": {
+        "title": "لغات البرمجة",
+        "html": "HTML",
+        "css": "CSS",
+        "javascript": "JavaScript",
+        "typescript": "TypeScript"
+      },
+      "frameworks": {
+        "title": "أطر العمل",
+        "react": "React",
+        "next": "Next.js",
+        "tanstack": "TanStack",
+        "vite": "Vite"
+      },
+      "styling": {
+        "title": "التنسيق وواجهات المستخدم",
+        "tailwind": "Tailwind CSS",
+        "architecture": "هيكلة CSS",
+        "designSystems": "أنظمة التصميم",
+        "motion": "الحركة"
+      },
+      "quality": {
+        "title": "الجودة",
+        "accessibility": "إمكانية الوصول (WCAG)",
+        "performance": "أداء الويب",
+        "testing": "Vitest وPlaywright",
+        "git": "Git ومراجعة الشيفرة"
+      }
+    },
+    "experience": {
+      "title": "الخبرة",
+      "subtitle": "أين عملت.",
+      "button": "استعرض رحلتي كاملة",
+      "period": "2023 — الآن",
+      "role": "مطور واجهات أمامية",
+      "team": "فريق المنتجات",
+      "description": "بناء واجهات المنتجات من البداية إلى النهاية: المكونات ونظام التصميم والحركة والأداء."
+    },
+    "sideQuests": {
+      "title": "مهارات إضافية",
+      "subtitle": "ما الذي أقدمه أيضًا في مجال الواجهات الأمامية.",
+      "items": {
+        "uiUx": {
+          "title": "تصميم واجهات المستخدم (UI/UX)",
+          "description": "أصمم باستخدام Figma لتكون عملية التسليم مباشرة والمفاضلات واضحة."
+        }
+      },
+      "projectsButton": "اطلع على مشاريعي"
+    },
+    "title": "عني",
+    "styledTitle": "رحلتي",
+    "description": "مطور واجهات أمامية يحب بناء تجارب تفاعلية."
+  },
+  "projects": {
+    "page": {
+      "title": "أعمال أنجزتها",
+      "styledTitle": "وأطلقتها.",
+      "description": "مجموعة من أعمال الواجهات الأمامية: ماهية كل مشروع، وما الذي قمت به، والأدوات المستخدمة."
+    },
+    "title": "المشاريع",
+    "recentWork": "أحدث الأعمال.",
+    "allProjects": "كل المشاريع"
+  },
+  "projectCards": {
+    "slots": { "games": "ألعاب", "web": "ويب", "design": "تصميم" },
+    "spaceArchive": {
+      "title": "مركز أرشيف الفضاء",
+      "description": "منصة تعليمية تفاعلية تجمع تجارب الويب وألعاب Unity لاستكشاف مهام الفضاء."
+    },
+    "snapgram": {
+      "title": "Snapgram",
+      "description": "تطبيق تواصل اجتماعي يتضمن تسجيل الدخول والمنشورات والإعجابات والحفظ والتفاعلات."
+    },
+    "portfolio": {
+      "title": "موقع أعمال مطور",
+      "description": "موقع شخصي يعرض رحلتي ومشاريعي وخبراتي من خلال واجهة تفاعلية."
+    },
+    "apollo": {
+      "title": "مهمة أبولو 15",
+      "description": "تجربة RPG تعليمية تتيح للاعبين استكشاف مهمة أبولو 15 القمرية."
+    },
+    "designSystem": {
+      "title": "استكشاف نظام تصميم",
+      "description": "نظام مكونات قابل لإعادة الاستخدام يركز على الاتساق وإمكانية الوصول وقابلية التوسع."
+    }
+  },
+  "journey": {
+    "page": {
+      "title": "كل خطوة قادتني",
+      "styledTitle": "إلى الواجهات الأمامية.",
+      "description": "لم أبدأ كمطور واجهات أمامية. غيرت الألعاب والتصميم والأتمتة والمجتمع طريقة بنائي للواجهات. تتبع مساري لتعرف القصة."
+    },
+    "timeline": {
+      "chapter": "الفصل 01",
+      "place": "تعلم ذاتي · استوديو غرفة النوم",
+      "title": "اللعبة الأولى، الخطأ الأول",
+      "story": "بدأت بتعديل الألعاب وبناء تجارب صغيرة في المتصفح. تعلمت أن الفضول أفضل معلم من أي منهج.",
+      "impact": "أبني نماذج أولية بسرعة، وأختبر مبكرًا، وأضبط الحركة والانتقالات والنقرات حتى تبدو مناسبة.",
+      "effect": "أثر ذلك على عملي في الواجهات الأمامية",
+      "tags": { "gameJams": "مسابقات الألعاب", "pixelArt": "رسم بكسلي" },
+      "takeaway": "أطلق أشياء صغيرة، وأطلقها باستمرار."
+    },
+    "achievements": {
+      "title": "الإنجازات",
+      "heading": "المسابقات و",
+      "styledTitle": "الهاكاثونات.",
+      "unlocked": "تم تحقيق إنجاز",
+      "description": "مطور واجهات أمامية يفكر كمصمم ومطور ألعاب وزميل فريق.",
+      "button": "استعرض المشاريع"
+    },
+    "achievementCards": [
+      {
+        "rank": "1st place",
+        "title": "48-hour product hackathon",
+        "subtitle": "Regional developer hackathon",
+        "description": "Built the interface for a four-person team's idea in one weekend — a booking flow that went from whiteboard to working demo in 48 hours."
+      },
+      {
+        "rank": "2nd place",
+        "title": "UI Design Competition",
+        "subtitle": "University Challenge",
+        "description": "Designed and prototyped a complete user experience focused on usability and accessibility."
+      }
+    ]
+  },
+  "projectDetail": {
+    "back": "كل المشاريع",
+    "type": "تطبيق ويب",
+    "yearBadge": "2025",
+    "title": "لوحة تحكم تجريبية",
+    "description": "مشروع تجريبي مؤقت لمعاينة تصميم صفحة التفاصيل.",
+    "liveSite": "الموقع المباشر",
+    "imageAlt": "معاينة المشروع",
+    "highlights": "أبرز النقاط",
+    "highlightTitle": "ما حللته وتعلمته",
+    "highlight": "بناء عرض بيانات مباشر",
+    "role": "دوري",
+    "stack": "التقنيات",
+    "year": "السنة",
+    "roleValue": "التصميم والواجهات الأمامية",
+    "stackValue": "التصميم والواجهات الأمامية",
+    "yearValue": "التصميم والواجهات الأمامية"
+  },
+  "projectDetails": {
+    "spaceArchive": {
+      "type": "تجربة تعليمية تفاعلية",
+      "year": "2024",
+      "title": "مركز أرشيف الفضاء",
+      "description": "منصة تعليمية تفاعلية تجمع بين تجارب الويب وألعاب Unity لاستكشاف المهمات الفضائية.",
+      "imageAlt": "معاينة مشروع مركز أرشيف الفضاء",
+      "role": "مطور واجهات أمامية",
+      "highlights": {
+        "0": "بناء أرشيف تفاعلي للمهمات الفضائية",
+        "1": "ربط المحتوى عبر الويب بتجارب ألعاب Unity"
+      }
+    },
+    "snapgram": {
+      "type": "تطبيق ويب",
+      "year": "2025",
+      "title": "Snapgram",
+      "description": "تطبيق تواصل اجتماعي يضم تسجيل الدخول والمنشورات والإعجابات والمحفوظات والتفاعلات.",
+      "imageAlt": "معاينة مشروع Snapgram",
+      "role": "مطور واجهات أمامية",
+      "highlights": {
+        "0": "تنفيذ تسجيل الدخول والتفاعلات الاجتماعية",
+        "1": "بناء تجارب المنشورات والإعجابات والمحتوى المحفوظ"
+      }
+    },
+    "portfolio": {
+      "type": "موقع معرض أعمال",
+      "year": "2025",
+      "title": "معرض أعمال المطور",
+      "description": "موقع شخصي يعرض مسيرتي ومشاريعي وخبراتي من خلال واجهة تفاعلية.",
+      "imageAlt": "معاينة معرض أعمال المطور",
+      "role": "التصميم والواجهات الأمامية",
+      "highlights": {
+        "0": "إنشاء معرض أعمال متجاوب مع صفحات لتفاصيل المشاريع",
+        "1": "إضافة دعم اللغتين العربية والإنجليزية"
+      }
+    },
+    "apollo15": {
+      "type": "لعبة Unity",
+      "year": "2023",
+      "title": "مهمة أبولو 15",
+      "description": "تجربة RPG تعليمية تتيح للاعبين استكشاف مهمة أبولو 15 القمرية.",
+      "imageAlt": "معاينة لعبة مهمة أبولو 15",
+      "role": "مطور ألعاب",
+      "highlights": {
+        "0": "تصميم تجربة تعليمية لاستكشاف سطح القمر",
+        "1": "تطوير اللعبة للويب باستخدام Unity WebGL"
+      }
+    },
+    "designSystem": {
+      "type": "نظام تصميم",
+      "year": "2025",
+      "title": "استكشاف نظام تصميم",
+      "description": "نظام مكونات قابلة لإعادة الاستخدام يركز على الاتساق وإمكانية الوصول وقابلية التوسع.",
+      "imageAlt": "معاينة مشروع نظام التصميم",
+      "role": "مصممة واجهات وتجربة المستخدم",
+      "highlights": {
+        "0": "إنشاء مكونات وأنماط واجهة قابلة لإعادة الاستخدام",
+        "1": "التركيز على إمكانية الوصول واتساق التصميم المرئي"
+      }
+    }
+  },
+  "player": {
+    "role": "مطور واجهات أمامية",
+    "level": "المستوى ٠٨"
+  },
+  "contact": {
+    "title": "لنبنِ شيئًا معًا",
+    "styledTitle": "بعناية.",
+    "description": "أخبرني عن الوظيفة أو المشروع. سأرد عليك بأسئلة وأفكار ورأي صريح حول مدى ملاءمتي.",
+    "locationLabel": "الموقع",
+    "location": "عمّان، الأردن",
+    "responseLabel": "الرد",
+    "responseTime": "خلال ٤٨ ساعة",
+    "emailLabel": "البريد الإلكتروني",
+    "emailCopied": "تم نسخ البريد الإلكتروني",
+    "form": {
+      "title": "ما الذي نعمل على إنشائه؟",
+      "roles": {
+        "Full-time role": "وظيفة بدوام كامل",
+        "Freelance": "عمل حر",
+        "Contract": "تعاقد",
+        "Consultation": "استشارة",
+        "Other": "أخرى"
+      },
+      "namePlaceholder": "اسمك",
+      "emailPlaceholder": "you@company.com",
+      "messagePlaceholder": "أخبرني عن الوظيفة أو المشروع",
+      "submit": "إرسال الرسالة"
+    }
+  }
+}

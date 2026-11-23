@@ -1,0 +1,294 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/geist";
+@import "@fontsource-variable/space-grotesk";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * Design system — editorial, calm, curved.
+ * Palette: sky blue (primary), deep violet (secondary), amber (highlight),
+ * white / light gray surfaces, slate text. All colors in oklch.
+ */
+
+@font-face {
+  font-family: "Granadia";
+  src: url("./assets/fonts/GRANADIA-BOOK.TTF") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Granadia";
+  src: url("./assets/fonts/GRANADIA-BOLD.TTF") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+}
+
+
+@theme inline {
+  --font-display:
+    "Granadia", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Granadia", sans-serif;
+
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 16px);
+  --radius-4xl: calc(var(--radius) + 24px);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-highlight: var(--highlight);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-glow-blue: var(--glow-blue);
+  --color-glow-purple: var(--glow-purple);
+  --color-glow-yellow: var(--glow-yellow);
+  --color-brand-purple: var(--purple);
+  --color-brand-blue: var(--blue);
+  --color-brand-yellow: var(--yellow);
+  --color-ink: var(--ink);
+  --color-ink-foreground: var(--ink-foreground);
+
+  --animate-drift: drift 22s ease-in-out infinite;
+  --animate-drift-slow: drift 30s ease-in-out infinite reverse;
+  --animate-float: float 7s ease-in-out infinite;
+  --animate-float-delayed: float 8s ease-in-out 1.5s infinite;
+  --animate-gradient-pan: gradient-pan 10s ease-in-out infinite;
+  --animate-dash: dash 18s linear infinite;
+  --font-heading: var(--font-sans);
+}
+
+:root {
+  --radius: 0.625rem;
+
+  /* Brand */
+  --blue: #4c428c;
+  /* --blue: #6aaed9; */
+  --purple: #4c428c;
+  --yellow: oklab(77.411% 0.04522 0.15533);
+
+  --background: oklch(1 0 0);
+  --foreground: #000000;
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0 0);
+  --primary: #000000;
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.97 0 0);
+  --secondary-foreground: oklch(0.205 0 0);
+  --highlight: var(--yellow);
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.556 0 0);
+  --accent: oklch(0.97 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  --ring: oklch(0.708 0 0);
+  --ink: oklch(0.278 0.03 256.8);
+  --ink-foreground: oklch(0.985 0.004 258);
+
+  --glow-blue: oklab(72.23% -0.04984 -0.07903 / 0.3);
+  --glow-purple: oklch(42.819% 0.11843 286.46 / 0.2);
+  --glow-yellow: oklab(77.411% 0.04522 0.15533 / 0.2);
+
+  --gradient-spectrum: linear-gradient(
+    100deg,
+    var(--blue) 0%,
+    var(--purple) 55%,
+    var(--yellow) 100%
+  );
+  --gradient-surface: linear-gradient(
+    160deg,
+    oklch(1 0 0 / 0.9),
+    oklch(1 0 0 / 0.55)
+  );
+  --shadow-soft:
+    0 1px 2px oklch(0.278 0.03 256.8 / 0.04),
+    0 8px 24px -12px oklch(0.278 0.03 256.8 / 0.12);
+  --shadow-float:
+    0 1px 2px oklch(0.278 0.03 256.8 / 0.05),
+    0 24px 60px -24px oklch(0.454 0.127 288.2 / 0.28);
+}
+
+.dark {
+  --blue: #9f95e4;
+  /* --blue: #6aaed9; */
+  --purple: #9f95e4;
+  --yellow: oklch(0.8 0.155 79.4);
+
+  --primary: oklch(0.922 0 0);
+  --secondary: oklch(0.269 0 0);
+  --highlight: var(--yellow);
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(21.5% 0.026 262);
+  --card-foreground: oklch(0.985 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ink: oklch(0.95 0.006 258);
+  --ink-foreground: oklch(0.18 0.025 262);
+
+  --glow-blue: oklch(0.77 0.1 240.9 / 0.2);
+  --glow-purple: oklab(42.819% 0.03356 -0.11358 / 0.2);
+  --glow-yellow: oklab(77.411% 0.04522 0.15533 / 0.2);
+
+  --gradient-surface: linear-gradient(
+    160deg,
+    oklch(0.26 0.03 262 / 0.75),
+    oklch(0.2 0.025 262 / 0.45)
+  );
+  --shadow-soft:
+    0 1px 2px oklch(0 0 0 / 0.2), 0 8px 24px -12px oklch(0 0 0 / 0.5);
+  --shadow-float:
+    0 1px 2px oklch(0 0 0 / 0.3), 0 30px 70px -30px oklch(0 0 0 / 0.8);
+
+  --ring: oklch(0.556 0 0);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    @apply font-sans;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    font-feature-settings: "cv11", "ss01";
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-font-smoothing: antialiased;
+    transition:
+      background-color 0.4s ease,
+      color 0.4s ease;
+    @apply bg-background text-foreground;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.03em;
+  }
+
+  ::selection {
+    background: var(--glow-blue);
+  }
+}
+
+/* ---------- Surfaces ---------- */
+
+@utility glass {
+  background: var(--gradient-surface);
+  backdrop-filter: blur(18px) saturate(150%);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-soft);
+}
+
+@utility elevate-soft {
+  box-shadow: var(--shadow-soft);
+}
+
+@utility elevate-float {
+  box-shadow: var(--shadow-float);
+}
+
+@utility bg-spectrum {
+  background-image: var(--gradient-spectrum);
+  background-size: 200% 200%;
+}
+
+@utility eyebrow {
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-muted-foreground);
+}
+
+/* Curved timeline segment draws downward */
+@utility draw-down {
+  clip-path: inset(0 0 100% 0);
+  transition: clip-path 1.4s cubic-bezier(0.65, 0, 0.35, 1);
+  &[data-visible="true"] {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+/* ---------- Keyframes ---------- */
+
+@keyframes drift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  33% {
+    transform: translate3d(6%, -4%, 0) scale(1.08);
+  }
+  66% {
+    transform: translate3d(-5%, 5%, 0) scale(0.95);
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+@keyframes gradient-pan {
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+@keyframes dash {
+  to {
+    stroke-dashoffset: -400;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
