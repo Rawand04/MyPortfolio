@@ -1,9 +1,16 @@
 import { useState } from "react";
 import { motion, type HTMLMotionProps } from "motion/react";
 
-type Props = HTMLMotionProps<"div">;
+type Props = HTMLMotionProps<"div"> & {
+  amount?: number;
+};
 
-const Reveal = ({ amount = 0.5, children, onAnimationComplete, ...props }: Props) => {
+const Reveal = ({
+  amount = 0.5,
+  children,
+  onAnimationComplete,
+  ...props
+}: Props) => {
   const [complete, setComplete] = useState(false);
 
   return (

@@ -27,7 +27,7 @@ const MyRole = ({ project }: MyRoleProps) => {
 
         <div className="flex flex-wrap gap-2">
           {project.stack.map((item) => (
-            <Badge key={item} className="font-semibold">
+            <Badge variant="other" key={item} className="font-semibold">
               {item}
             </Badge>
           ))}

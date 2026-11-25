@@ -1,5 +1,3 @@
-import { LayoutDashboard, Palette, Gauge } from "lucide-react";
-
 export const navLinks = [
   { to: "/projects", label: "projects" },
   { to: "/about", label: "about" },
@@ -8,10 +6,6 @@ export const navLinks = [
 export const profile = {
   name: "Rawand Abuhasneh",
   initials: "RA",
-  role: "Frontend Developer",
-  location: "Amman, Jordan",
-  email: "abuhasnehrawand@gmail.com",
-  availability: "Open to select collaborations",
   socials: [
     { label: "GitHub", href: "https://github.com/rawand04" },
     {
@@ -72,10 +66,6 @@ export const sectionTitles = {
     title: "about.toolkit.sectionTitle",
     subTitle: "about.toolkit.sectionSubtitle",
   },
-  sideQuests: {
-    title: "about.sideQuests.title",
-    subTitle: "about.sideQuests.subtitle",
-  },
   recentWork: {
     title: "projects.title",
     subTitle: "projects.recentWork",
@@ -87,22 +77,6 @@ export const projectsPage = {
   title: "projects.page.title",
   styledTitle: "projects.page.styledTitle",
   description: "projects.page.description",
-};
-
-export const journeyPage = {
-  title: "journey.page.title",
-  styledTitle: "journey.page.styledTitle",
-  description: "journey.page.description",
-};
-
-export const contactPage = {
-  title: "contact.title",
-  styledTitle: "contact.styledTitle",
-  description: "contact.description",
-  locationLabel: "contact.locationLabel",
-  location: "contact.location",
-  responseLabel: "contact.responseLabel",
-  responseTime: "contact.responseTime",
 };
 
 export const contactFormContent = {
@@ -118,11 +92,6 @@ export const contactFormContent = {
   emailPlaceholder: "contact.form.emailPlaceholder",
   messagePlaceholder: "contact.form.messagePlaceholder",
   submit: "contact.form.submit",
-};
-
-export const emailContent = {
-  label: "contact.emailLabel",
-  copied: "contact.emailCopied",
 };
 
 export const experienceContent = {
@@ -151,94 +120,12 @@ export const experienceContent = {
   ],
 };
 
-export const sideQuestCards = Array.from({ length: 4 }, () => ({
-  title: "about.sideQuests.items.uiUx.title",
-  description: "about.sideQuests.items.uiUx.description",
-}));
-
-export const sideQuestProjectsButton = "about.sideQuests.projectsButton";
-
-export const journeyContent = {
-  timeline: Array.from({ length: 5 }, () => ({
-    chapter: "journey.timeline.chapter",
-    year: "2016",
-    place: "journey.timeline.place",
-    title: "journey.timeline.title",
-    story: "journey.timeline.story",
-    impact: "journey.timeline.impact",
-    tags: [
-      "journey.timeline.tags.gameJams",
-      "JavaScript",
-      "journey.timeline.tags.pixelArt",
-    ],
-    takeaway: "journey.timeline.takeaway",
-  })),
-  achievements: {
-    sectionTitle: "journey.achievements.title",
-    title: "journey.achievements.heading",
-    styledTitle: "journey.achievements.styledTitle",
-    unlocked: "journey.achievements.unlocked",
-    description: "journey.achievements.description",
-    button: "journey.achievements.button",
-  },
-  achievementCards: [
-    {
-      rank: "journey.achievementCards.0.rank",
-      title: "journey.achievementCards.0.title",
-      subtitle: "journey.achievementCards.0.subtitle",
-      description: "journey.achievementCards.0.description",
-    },
-    {
-      rank: "journey.achievementCards.1.rank",
-      title: "journey.achievementCards.1.title",
-      subtitle: "journey.achievementCards.1.subtitle",
-      description: "journey.achievementCards.1.description",
-    },
-    {
-      rank: "journey.achievementCards.1.rank",
-      title: "journey.achievementCards.1.title",
-      subtitle: "journey.achievementCards.1.subtitle",
-      description: "journey.achievementCards.1.description",
-    },
-    {
-      rank: "journey.achievementCards.1.rank",
-      title: "journey.achievementCards.1.title",
-      subtitle: "journey.achievementCards.1.subtitle",
-      description: "journey.achievementCards.1.description",
-    },
-  ],
-};
-
 export const homeContent = {
-  whatIDo: {
-    title: "whatIDo.title",
-    subtitle: "whatIDo.subtitle",
-    services: [
-      {
-        title: "whatIDo.services.productInterfaces.title",
-        description: "whatIDo.services.productInterfaces.description",
-        icon: LayoutDashboard,
-      },
-      {
-        title: "whatIDo.services.designSystems.title",
-        description: "whatIDo.services.designSystems.description",
-        icon: Palette,
-      },
-      {
-        title: "whatIDo.services.performance.title",
-        description: "whatIDo.services.performance.description",
-        icon: Gauge,
-      },
-    ],
-  },
   hero: {
-    title: "hero.title",
     name: "hero.name",
-    styledTitle: "hero.styledTitle",
     description: "hero.description",
     selectedWork: "hero.selectedWork",
     story: "hero.story",
-    stats: Array.from({ length: 3 }, () => "hero.stat"),
   },
   cta: {
     title: "cta.title",
@@ -255,16 +142,4 @@ export const projectDetailUI = {
   role: "projectDetail.role",
   stack: "projectDetail.stack",
   year: "projectDetail.year",
-  liveSite: "projectDetail.liveSite",
-};
-
-export const playerCardContent = {
-  role: "player.role",
-  level: "player.level",
-  skills: [
-    "React & TypeScript",
-    "React & TypeScript",
-    "React & TypeScript",
-    "React & TypeScript",
-  ],
 };

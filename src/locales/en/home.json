@@ -8,31 +8,12 @@
     "who": "Who Am I?",
     "description": " a developer shaped by the world of client experiences -Games and Frontend-",
     "selectedWork": "See Selected Work",
-    "story": "About me",
-    "stat": "years making things"
+    "story": "About me"
   },
   "cta": {
     "title": "Let’s build your next",
     "styledTitle": "interface.",
     "description": "Hiring for a frontend role or need help on a project? I’d love to hear about it.",
     "button": "Get in Touch"
-  },
-  "whatIDo": {
-    "title": "What do I do",
-    "subtitle": "Frontend, done carefully.",
-    "services": {
-      "productInterfaces": {
-        "title": "Product Interfaces",
-        "description": "Responsive, component-driven UIs in React and TypeScript, built to be easy to maintain and evolve."
-      },
-      "designSystems": {
-        "title": "Design Systems",
-        "description": "Reusable components, consistent styling, and scalable UI architecture that keeps products cohesive."
-      },
-      "performance": {
-        "title": "Performance & Quality",
-        "description": "Accessible, responsive, and optimized experiences with attention to performance, usability, and clean code."
-      }
-    }
   }
 }

@@ -15,6 +15,13 @@
  */
 
 @font-face {
+  font-family: "Arabixel";
+  src: url("./assets/fonts/ARABIXEL\ BASIC.TTF") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
   font-family: "Granadia";
   src: url("./assets/fonts/GRANADIA-BOOK.TTF") format("woff2");
   font-weight: 400;
@@ -93,8 +100,8 @@
 }
 
 .font-arabic {
-  --font-display: "Handjet", sans-serif;
-  --font-sans: "Handjet", sans-serif;
+  --font-display: "Granadia", sans-serif;
+  --font-sans: "Granadia", sans-serif;
 }
 
 :root {

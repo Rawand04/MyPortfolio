@@ -1,28 +1,23 @@
 {
   "navigation": {
-    "achievements": "Achievements",
     "projects": "Projects",
     "about": "About",
     "contact": "Let's Talk",
     "Rawand Abuhasneh": "Rawand Abuhasneh",
     "RA": "RA"
   },
-
   "footer": {
     "bio": "Frontend Developer in Amman, Jordan. Building calm, considered products at the intersection of code, design, play and people.",
     "thanksForPlaying": "Thanks for playing",
     "continue": "continue?"
   },
-
   "about": {
     "title": "Frontend first,",
     "styledTitle": "for a happy user",
     "description": "I’m Rawand Abuhasneh, a frontend developer in Amman, Jordan. I build interfaces that are fast, accessible and pleasant to use and code that the next developer is happy to open.",
-
     "toolkit": {
       "sectionTitle": "Toolkit",
       "sectionSubtitle": "The technologies I use to design, build, and ship products.",
-
       "frontend": {
         "title": "Frontend",
         "html": "HTML5",
@@ -32,24 +27,19 @@
         "react": "React",
         "next": "Next.js"
       },
-
       "ui": {
         "title": "UI & Styling",
         "tailwind": "Tailwind CSS",
         "responsive": "Responsive Design",
         "figma": "Figma"
       },
-
       "tools": {
         "title": "Tools & Technologies",
         "git": "Git",
         "github": "GitHub",
         "rest": "REST APIs",
-        "tanstack": "TanStack Query",
-        "vite": "Vite",
-        "npm": "npm / pnpm"
+        "tanstack": "TanStack Query"
       },
-
       "additional": {
         "title": "Additional",
         "cs": "C#",
@@ -58,7 +48,6 @@
         "rpa": "Process Automation (RPA)"
       }
     },
-
     "experience": {
       "title": "Experience",
       "subtitle": "Where I’ve worked.",
@@ -83,17 +72,6 @@
           "description": "Automating workflows, improving internal processes, and building efficient systems across teams."
         }
       ]
-    },
-    "sideQuests": {
-      "title": "Side quests",
-      "subtitle": "What else I bring to the frontend.",
-      "items": {
-        "uiUx": {
-          "title": "UI/UX design",
-          "description": "I design in Figma, so handoffs are short and trade-offs are clear."
-        }
-      },
-      "projectsButton": "See my projects"
     }
   },
   "projects": {
@@ -107,85 +85,20 @@
     }
   },
   "projectCards": {
-    "slots": { "contest": "contest", "project": "project" },
-    "spaceArchive": {
-      "title": "Space Archive Hub",
-      "description": "An interactive educational platform combining web experiences and Unity games to explore space missions."
-    },
-    "snapgram": {
-      "title": "Snapgram",
-      "description": "A social media application with authentication, posts, likes, saves, and user interactions."
-    },
-    "portfolio": {
-      "title": "Developer Portfolio",
-      "description": "A personal portfolio showcasing my journey, projects, and experience through interactive UI."
-    },
-    "apollo": {
-      "title": "Apollo 15 Mission",
-      "description": "An educational RPG experience that lets players explore the Apollo 15 lunar mission."
-    },
-    "designSystem": {
-      "title": "Design System Exploration",
-      "description": "A reusable component system focused on consistency, accessibility, and scalable interfaces."
+    "slots": {
+      "contest": "contest",
+      "project": "project"
     }
-  },
-  "journey": {
-    "page": {
-      "title": "How I Got Here",
-      "styledTitle": "Here",
-      "description": "The projects, communities, and experiences that shaped my perspective as a developer."
-    },
-    "timeline": {
-      "chapter": "Chapter 01",
-      "place": "Self-taught · Bedroom studio",
-      "title": "The first game, the first bug",
-      "story": "Started by modding games and building tiny browser experiments. Learned that curiosity is a better teacher than any syllabus.",
-      "impact": "I prototype fast, test early and tune every hover, transition and click until it feels right — the same loop as tuning game feel.",
-      "effect": "Effect on my frontend",
-      "tags": { "gameJams": "Game jams", "pixelArt": "Pixel art" },
-      "takeaway": "Ship small, ship often."
-    },
-    "achievements": {
-      "title": "Achievements",
-      "heading": "Contests &",
-      "styledTitle": " hackathons.",
-      "unlocked": "Achievement unlocked",
-      "description": "A frontend developer who thinks like a designer, a game maker and a teammate.",
-      "button": "See projects"
-    },
-    "achievementCards": [
-      {
-        "rank": "1st place",
-        "title": "48-hour product hackathon",
-        "subtitle": "Regional developer hackathon",
-        "description": "Built the interface for a four-person team's idea in one weekend — a booking flow that went from whiteboard to working demo in 48 hours."
-      },
-      {
-        "rank": "2nd place",
-        "title": "UI Design Competition",
-        "subtitle": "University Challenge",
-        "description": "Designed and prototyped a complete user experience focused on usability and accessibility."
-      }
-    ]
   },
   "projectDetail": {
     "back": "All projects",
-    "type": "Web app",
-    "yearBadge": "2025",
-    "title": "Demo Dashboard",
-    "description": "A temporary sample project used to preview the detail page layout.",
     "liveSite": "Live Site",
     "gitRepo": "Github Repo",
-    "imageAlt": "Project preview",
     "highlights": "Highlights",
     "highlightTitle": "What I solved & learned",
-    "highlight": "Built a real-time data view",
     "role": "My Role",
     "stack": "Stack",
-    "year": "Year",
-    "roleValue": "Design & frontend",
-    "stackValue": "Design & frontend",
-    "yearValue": "Design & frontend"
+    "year": "Year"
   },
   "projectDetails": {
     "spaceProject": {
@@ -193,7 +106,6 @@
       "year": "2026",
       "title": "Space Archive Hub",
       "description": "An interactive educational experience combining a React web application with Unity-powered space games inspired by Apollo, Artemis, and Mars missions.",
-      "imageAlt": "Space Project preview",
       "role": "Frontend & Unity Developer",
       "highlights": {
         "0": "Developed browser-based Unity games exploring Apollo, Artemis, and Mars missions while learning Unity with Unity AI Assistant",
@@ -241,7 +153,6 @@
       "year": "2025",
       "title": "NYTimesFood",
       "description": "A recipe discovery and collection platform built with Next.js, featuring searchable recipes, personalized collections, authentication, and modern state management.",
-      "imageAlt": "NYTimesFood project preview",
       "role": "Frontend Developer",
       "highlights": {
         "0": "Built a dynamic recipe experience with filtering, search, server-side data fetching, and detailed recipe pages",
@@ -253,7 +164,6 @@
       "year": "2026",
       "title": "Natours",
       "description": "A responsive tour-booking landing page showcasing outdoor adventures with reusable components, tour cards, customer feedback, and a dedicated contact experience.",
-      "imageAlt": "Natours project preview",
       "role": "Frontend Developer",
       "highlights": {
         "0": "Built a responsive multi-page experience using React Router and reusable data-driven components",
@@ -273,20 +183,7 @@
       }
     }
   },
-  "player": {
-    "role": "Frontend Developer",
-    "level": "Lv. 08"
-  },
   "contact": {
-    "title": "Let’s build something",
-    "styledTitle": "considered.",
-    "description": "Tell me about the role or project. I’ll reply with questions, ideas and an honest take on whether I’m the right fit.",
-    "locationLabel": "Location",
-    "location": "Amman, Jordan",
-    "responseLabel": "Response",
-    "responseTime": "Within 48 hours",
-    "emailLabel": "Email",
-    "emailCopied": "Email copied to clipboard",
     "form": {
       "title": "What are we making?",
       "roles": {

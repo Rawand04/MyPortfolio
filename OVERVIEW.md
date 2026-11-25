@@ -1,83 +1,58 @@
-# Portfolio Website Overview
+# Portfolio Overview
 
 ## Summary
 
-A bilingual, responsive portfolio for **Rawand Abuhasneh**, a frontend developer based in Amman, Jordan. The site presents selected work, background, skills, and contact information through a playful interface inspired by games and pixel art.
+A bilingual portfolio for Rawand Abuhasneh, a frontend developer in Amman, Jordan. It presents selected projects, professional experience, a toolkit, and a contact form in a responsive interface with playful, game-inspired details.
 
-## Main pages
+## Routes
 
-- **Home (`/`)** — introduction, services, featured projects, and calls to action.
-- **About (`/about`)** — experience, toolkit, and personal interests.
-- **Projects (`/projects`)** — the project collection.
-- **Project details (`/projects/:slug`)** — project descriptions, roles, highlights, technology stacks, media, and available external links.
-- **Contact (`/contact`)** — contact details and a message form.
-
-The journey page components and content exist in the codebase, but its route is currently commented out in `src/App.tsx`.
+- `/` — Introduction, Roody interactions, recent projects, and a contact call to action.
+- `/about` — Profile introduction, toolkit, and experience.
+- `/projects` — Project collection.
+- `/projects/:slug` — Project details, including role, highlights, stack, media, and external links.
+- `/contact` — Contact form.
 
 ## Features
 
-- English and Arabic translations, with language switching and right-to-left support.
+- English and Arabic translations with right-to-left layout support.
 - Light and dark themes.
-- Responsive layouts and shared navigation, footer, and page components.
-- Motion and reveal effects, custom illustrations, and sound assets.
-- Project information maintained in `src/lib/projects.ts` and localized copy in `src/locales/`.
+- Shared site header, footer, page layout, and reusable UI components.
+- Reveal and motion effects, plus Roody sprite animations and scroll interactions on the home page.
+- Project data in `src/lib/projects.ts`; translations in `src/locales/`.
+- Contact form validation with TanStack Form and Zod; submissions are sent to Formspree.
 - Downloadable résumé in `src/assets/files/`.
 
-## Libraries and tools
+## Main technologies
 
-### Application
-
-- **React 19** and **React DOM** — UI and rendering
-- **React Router** (`react-router`, `react-router-dom`) — client-side routing
-- **TypeScript** — static typing
-- **Vite** and **`@vitejs/plugin-react`** — development server and production bundling
-
-### Styling and UI
-
-- **Tailwind CSS 4** and **`@tailwindcss/vite`** — utility styling and Vite integration
-- **Radix UI** (`radix-ui`, `@radix-ui/themes`) — accessible UI primitives and themes
-- **shadcn** — UI component tooling
-- **class-variance-authority** — variant-based component styles
-- **cn** — class name utilities
-- **tw-animate-css** — animation utilities
-- **Lucide React** — icons
-- **Handjet** (`@fontsource/*`) — bundled typefaces
-
-### Interaction and content
-
-- **Motion** and **Framer Motion** — animations
-- **i18next**, **react-i18next**, **i18next-browser-languagedetector**, and **i18next-http-backend** — translations and language detection/loading
-- **TanStack Form** — form state and validation integration
-- **React Player** — embedded video playback
-- **use-sound** — sound effects
-- **usehooks-ts** — reusable React hooks
-- **Sonner** — toast notifications
-
-### Development
-
-- **Oxlint** — linting
-- **TypeScript** and **`@types/*`** — compiler and type definitions
+- React 19 and TypeScript
+- Vite
+- React Router
+- Tailwind CSS 4
+- Motion
+- i18next and react-i18next
+- TanStack Form and Zod
+- Sonner for toast messages
+- Lucide React icons
 
 ## Project structure
 
 ```text
 src/
-├── assets/                 # Images, fonts, sound, and résumé
+├── assets/                  # Images, fonts, sound, and résumé
 ├── components/
-│   ├── _root/              # App layout, pages, and page sections
-│   ├── layout/             # Site header and footer
-│   ├── shared/             # Reusable site components
-│   └── ui/                 # Reusable interface primitives
-├── hooks/                  # Shared React hooks
-├── i18n/                   # Localization setup
-├── lib/                    # Portfolio content and utilities
-├── locales/                # English and Arabic translations
-└── types/                  # Shared TypeScript types
+│   ├── _root/               # Routes, page sections, and root layout
+│   ├── layout/              # Site header and footer
+│   ├── roody-stage/         # Roody state, scroll behavior, and positioning
+│   ├── shared/              # Shared page components and Roody renderer
+│   └── ui/                  # Reusable interface components
+├── hooks/                   # Shared React hooks
+├── i18n/                    # Translation setup
+├── lib/                     # Site content, project data, and utilities
+├── locales/                 # English and Arabic translations
+└── types/                   # Shared TypeScript types
 ```
 
 ## Run locally
-
-Install dependencies, then start the Vite development server:
 
 ```bash
 npm install
