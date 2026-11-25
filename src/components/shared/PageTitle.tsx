@@ -11,11 +11,11 @@ const PageTitle = ({
   return (
     <Reveal className={`flex flex-col gap-3 ${className}`}>
       <h1
-        className={`text-5xl md:text-7xl font-display font-semibold ${titleClassName}`}
+        className={`text-5xl md:text-7xl font-semibold leading-snug ${titleClassName}`}
       >
         {title}{" "}
         <span className="inline-block relative whitespace-wrap">
-          <span className="text-[#6AAED9] animate-gradient-pan">
+          <span className="text-brand-blue animate-gradient-pan">
             {styledTitle}
           </span>
         </span>

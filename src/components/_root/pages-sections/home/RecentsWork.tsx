@@ -13,12 +13,14 @@ const RecentsWork = () => {
   const { t } = useTranslation("common");
   const { isArabic } = useLanguage();
   return (
-    <Reveal>
+    <Reveal amount={0.2}>
       <div className="flex justify-between items-end max-sm:flex-col max-sm:items-start gap-6 mb-10">
-        <SectionTitle
-          title={sectionTitles.recentWork.title}
-          subTitle={sectionTitles.recentWork.subTitle}
-        />
+        <div>
+          <SectionTitle
+            title={sectionTitles.recentWork.title}
+            subTitle={sectionTitles.recentWork.subTitle}
+          />
+        </div>
         <Button
           onClick={() => navigate("/projects")}
           variant="secondary"

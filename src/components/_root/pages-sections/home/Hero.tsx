@@ -1,63 +1,67 @@
-import { useRef, type MouseEvent } from "react";
-import { Swoosh } from "../../../shared/Curve";
+import { useState } from "react";
 import { Button } from "../../../ui/button";
-import PlayerCard from "./PlayerCard";
-import QuestLog from "./QuestLog";
-import { homeContent } from "@/lib/content";
-import { useTranslation } from "react-i18next";
-import { useNavigate } from "react-router-dom";
+import useSound from "use-sound";
+
 import Reveal from "@/components/shared/Reveal";
-import { useScreenSize } from "@/hooks/useScreenSize";
+import pop from "@/assets/sounds/pop.mp3";
+import { ChevronDown } from "lucide-react";
+import { motion } from "motion/react";
+import { useTranslation } from "react-i18next";
+import { useRoodyPlay } from "@/components/roody-stage/RoodyPlayContext";
 
 const Hero = () => {
-  const { isDesktop } = useScreenSize();
-  const divRef = useRef<HTMLDivElement>(null);
+  const [play] = useSound(pop, { volume: 0.5 });
+  const [showScrollHint, setShowScrollHint] = useState(false);
+  const playRoody = useRoodyPlay();
   const { t } = useTranslation("home");
-  const clamp = (v: number, min: number, max: number) =>
-    Math.min(max, Math.max(min, v));
-  const onMove = (e: MouseEvent<HTMLElement>) => {
-    const el = divRef.current;
-    if (!el) return;
-    const rect = el.getBoundingClientRect();
-    const x = clamp((e.clientX - rect.left) / rect.width - 0.5, -0.5, 0.5);
-    const y = clamp((e.clientY - rect.top) / rect.height - 0.5, -0.5, 0.5);
-    el.style.setProperty("--mx", String(x));
-    el.style.setProperty("--my", String(y));
+
+  const handlePlayClick = () => {
+    play();
+    setShowScrollHint(true);
+    playRoody();
   };
-  const navigate = useNavigate();
 
   return (
-    <Reveal
-      onMouseMove={onMove}
-      className="flex m-auto mt-20 mb-10 leading-none max-sm:flex-col"
-    >
-      <div className="w-full lg:w-1/2 flex flex-col gap-5">
-        <h1 className="text-[50px] lg:text-[76px] font-display text-foreground font-semibold">
-          {t(homeContent.hero.title)}{" "}
-          
-        </h1>
-        <p className="text-lg lg:text-xl text-muted-foreground my-4">
-          {t(homeContent.hero.description)}
-        </p>
+    <Reveal className="flex m-auto items-start mt-[20%] leading-none max-sm:flex-col h-full">
+      <div className="w-full items-center flex flex-col gap-10">
+        <div className="relative">
+          <h1 className="text-[50px] lg:text-[76px] text-center leading-snug text-foreground font-semibold">
+            {t("hero.title")}
+            <span className="text-brand-blue"> {t("hero.styledTitle")}</span>
+          </h1>
+        </div>
 
-        <div className="flex gap-4 flex-wrap">
-          <Button variant="primary" onClick={() => navigate("/projects/")}>
-            {t(homeContent.hero.selectedWork)}
+        <div className="wrap">
+          <Button
+            data-roody-start
+            className="text-2xl w-fit"
+            size="xl"
+            onClick={handlePlayClick}
+          >
+            {t("hero.playBtn")}
           </Button>
-          <Button variant="secondary" onClick={() => navigate("/achievements/")}>
-            {t(homeContent.hero.story)}
-          </Button>
+          {showScrollHint && (
+            <motion.div
+              initial={{ opacity: 0, y: -8 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.4, ease: "easeOut" }}
+              className="pointer-events-none absolute left-1/2 top-full z-10 mt-3 flex -translate-x-1/2 flex-col items-center gap-1 whitespace-nowrap text-sm text-muted-foreground"
+            >
+              <span> {t("hero.scroll")}</span>
+              <motion.span
+                animate={{ y: [0, 6, 0] }}
+                transition={{
+                  duration: 1.2,
+                  repeat: Infinity,
+                  ease: "easeInOut",
+                }}
+              >
+                <ChevronDown aria-hidden="true" size={18} />
+              </motion.span>
+            </motion.div>
+          )}
         </div>
       </div>
-      {isDesktop && (
-        <div
-          ref={divRef}
-          className="relative h-120 w-1/2  overflow-hidden"
-        >
-          <PlayerCard />
-          <QuestLog />
-        </div>
-      )}
     </Reveal>
   );
 };

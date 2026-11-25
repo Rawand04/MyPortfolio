@@ -17,7 +17,7 @@ const App = () => {
       <Routes>
         <Route element={<RootLayout />}>
           <Route index element={<HomePage />} />
-          <Route path="/achievements" element={<Journey />} />
+          {/* <Route path="/achievements" element={<Journey />} /> */}
           <Route path="/about" element={<About />} />
           <Route path="/projects" element={<Projects />} />
           <Route path="/projects/:slug" element={<ProjectDetails />} />

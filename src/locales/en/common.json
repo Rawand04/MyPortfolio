@@ -16,52 +16,73 @@
 
   "about": {
     "title": "Frontend first,",
-    "styledTitle": "with a designer’s eye.",
-    "description": "I’m Rawand Abuhasneh, a frontend developer in Amman, Jordan. I build interfaces that are fast, accessible and pleasant to use — and code that the next developer is happy to open.",
+    "styledTitle": "for a happy user",
+    "description": "I’m Rawand Abuhasneh, a frontend developer in Amman, Jordan. I build interfaces that are fast, accessible and pleasant to use and code that the next developer is happy to open.",
 
     "toolkit": {
       "sectionTitle": "Toolkit",
-      "sectionSubtitle": "What I work with.",
+      "sectionSubtitle": "The technologies I use to design, build, and ship products.",
 
-      "languages": {
-        "title": "Languages",
-        "cs": "C#",
-        "javascript": "JavaScript",
-        "typescript": "TypeScript"
-      },
-
-      "frameworks": {
-        "title": "Frameworks",
+      "frontend": {
+        "title": "Frontend",
+        "html": "HTML5",
+        "css": "CSS3",
+        "javascript": "JavaScript (ES6+)",
+        "typescript": "TypeScript",
         "react": "React",
-        "next": "Next.js",
-        "tanstack": "TanStack",
-        "unity": "Unity"
+        "next": "Next.js"
       },
 
-      "styling": {
-        "title": "Styling & UI",
+      "ui": {
+        "title": "UI & Styling",
         "tailwind": "Tailwind CSS",
-        "architecture": "CSS Architecture",
-        "designSystems": "Design Systems",
-        "motion": "Motion"
+        "responsive": "Responsive Design",
+        "figma": "Figma"
       },
 
-      "quality": {
-        "title": "Quality",
-        "accessibility": "Accessibility (WCAG)",
-        "performance": "Web Performance",
-        "testing": "Vitest & Playwright",
-        "git": "Git & Code Review"
+      "tools": {
+        "title": "Tools & Technologies",
+        "git": "Git",
+        "github": "GitHub",
+        "rest": "REST APIs",
+        "tanstack": "TanStack Query",
+        "vite": "Vite",
+        "npm": "npm / pnpm"
+      },
+
+      "additional": {
+        "title": "Additional",
+        "cs": "C#",
+        "unity": "Unity",
+        "bitrix": "Bitrix24 CRM",
+        "rpa": "Process Automation (RPA)"
       }
     },
+
     "experience": {
       "title": "Experience",
       "subtitle": "Where I’ve worked.",
       "button": "See the full journey",
-      "period": "2023 — Now",
-      "role": "Frontend Developer",
-      "team": "Product team",
-      "description": "Building product interfaces end to end: components, design system, motion and performance."
+      "entries": [
+        {
+          "period": "2025 — Now",
+          "role": "Frontend Developer",
+          "team": "Frontend Team",
+          "description": "Creating polished web experiences with React and Next.js combining reusable components, responsive design, API integration, and performance-focused development."
+        },
+        {
+          "period": "2024 — 2025",
+          "role": "Game Developer",
+          "team": "Immersion Team",
+          "description": "Developing interactive educational experiences while learning production workflows, collaboration, and deployment."
+        },
+        {
+          "period": "2023 — 2024",
+          "role": "CRM & RPA Officer",
+          "team": "Automation Team",
+          "description": "Automating workflows, improving internal processes, and building efficient systems across teams."
+        }
+      ]
     },
     "sideQuests": {
       "title": "Side quests",
@@ -82,11 +103,11 @@
     "page": {
       "title": "Things I’ve",
       "styledTitle": "built and shipped.",
-      "description": "A selection of frontend work — what each project is, what I did, and the tools I used."
+      "description": "A selection of frontend work, what each project is, what I did, and the tools I used."
     }
   },
   "projectCards": {
-    "slots": { "games": "games", "web": "web", "design": "design" },
+    "slots": { "contest": "contest", "project": "project" },
     "spaceArchive": {
       "title": "Space Archive Hub",
       "description": "An interactive educational platform combining web experiences and Unity games to explore space missions."
@@ -154,6 +175,7 @@
     "title": "Demo Dashboard",
     "description": "A temporary sample project used to preview the detail page layout.",
     "liveSite": "Live Site",
+    "gitRepo": "Github Repo",
     "imageAlt": "Project preview",
     "highlights": "Highlights",
     "highlightTitle": "What I solved & learned",
@@ -166,28 +188,28 @@
     "yearValue": "Design & frontend"
   },
   "projectDetails": {
-    "spaceArchive": {
-      "type": "Educational web experience",
-      "year": "2024",
+    "spaceProject": {
+      "type": "Educational web & game experience",
+      "year": "2026",
       "title": "Space Archive Hub",
-      "description": "An interactive educational platform combining web experiences and Unity games to explore space missions.",
-      "imageAlt": "Space Archive Hub project preview",
-      "role": "Frontend Developer",
+      "description": "An interactive educational experience combining a React web application with Unity-powered space games inspired by Apollo, Artemis, and Mars missions.",
+      "imageAlt": "Space Project preview",
+      "role": "Frontend & Unity Developer",
       "highlights": {
-        "0": "Built an interactive space mission archive",
-        "1": "Connected web content with Unity game experiences"
+        "0": "Developed browser-based Unity games exploring Apollo, Artemis, and Mars missions while learning Unity with Unity AI Assistant",
+        "1": "Built a React platform to present missions, launch games, and deliver an engaging educational experience"
       }
     },
     "snapgram": {
-      "type": "Web App",
-      "year": "2025",
+      "type": "Social media platform",
+      "year": "2026",
       "title": "Snapgram",
-      "description": "A social media application with authentication, posts, likes, saves, and user interactions.",
-      "imageAlt": "Snapgram preview",
+      "description": "A full-stack social media application where users can share photos, discover content, follow other users, and manage their profiles.",
+      "imageAlt": "Snapgram project preview",
       "role": "Frontend Developer",
       "highlights": {
-        "0": "Implemented authentication and social interactions",
-        "1": "Built post, likes, and saved content experiences"
+        "0": "Implemented authentication, post creation, profile management, and follow functionality using Appwrite",
+        "1": "Built a responsive social experience with React Query for efficient server-state management"
       }
     },
     "lingohub": {
@@ -202,28 +224,52 @@
         "1": "Added English and Arabic language support"
       }
     },
-    "apollo15": {
-      "type": "Unity game",
-      "year": "2023",
-      "title": "Apollo 15 Mission",
-      "description": "An educational RPG experience that lets players explore the Apollo 15 lunar mission.",
-      "imageAlt": "Apollo 15 Mission game preview",
-      "role": "Game Developer",
+    "agencyAi": {
+      "type": "Agency website",
+      "year": "2026",
+      "title": "agency.ai",
+      "description": "A responsive digital agency website showcasing services, portfolio, team members, and a contact experience with multilingual support.",
+      "imageAlt": "agency.ai project preview",
+      "role": "Frontend Developer",
       "highlights": {
-        "0": "Designed an educational lunar exploration experience",
-        "1": "Built the game for the web with Unity WebGL"
+        "0": "Implemented English and Arabic localization with RTL support using i18next",
+        "1": "Built a responsive landing page with light and dark themes"
       }
     },
-    "designSystem": {
-      "type": "Design system",
+    "nyTimesFood": {
+      "type": "Recipe discovery platform",
       "year": "2025",
-      "title": "Design System Exploration",
-      "description": "A reusable component system focused on consistency, accessibility, and scalable interfaces.",
-      "imageAlt": "Design system project preview",
-      "role": "UI/UX Designer",
+      "title": "NYTimesFood",
+      "description": "A recipe discovery and collection platform built with Next.js, featuring searchable recipes, personalized collections, authentication, and modern state management.",
+      "imageAlt": "NYTimesFood project preview",
+      "role": "Frontend Developer",
       "highlights": {
-        "0": "Created reusable interface components and patterns",
-        "1": "Focused on accessibility and consistent visual design"
+        "0": "Built a dynamic recipe experience with filtering, search, server-side data fetching, and detailed recipe pages",
+        "1": "Implemented authentication flows and client-side persistence using Zustand, Zod, and secure session handling"
+      }
+    },
+    "natours": {
+      "type": "Tour booking landing page",
+      "year": "2026",
+      "title": "Natours",
+      "description": "A responsive tour-booking landing page showcasing outdoor adventures with reusable components, tour cards, customer feedback, and a dedicated contact experience.",
+      "imageAlt": "Natours project preview",
+      "role": "Frontend Developer",
+      "highlights": {
+        "0": "Built a responsive multi-page experience using React Router and reusable data-driven components",
+        "1": "Created modular UI sections with TypeScript and CSS Modules for maintainable styling"
+      }
+    },
+    "todo": {
+      "type": "Tour booking landing page",
+      "year": "2026",
+      "title": "My Notebook To Do",
+      "description": "A responsive tour-booking landing page showcasing outdoor adventures with reusable components, tour cards, customer feedback, and a dedicated contact experience.",
+      "imageAlt": "Natours project preview",
+      "role": "Frontend Developer",
+      "highlights": {
+        "0": "Built a responsive multi-page experience using React Router and reusable data-driven components",
+        "1": "Created modular UI sections with TypeScript and CSS Modules for maintainable styling"
       }
     }
   },

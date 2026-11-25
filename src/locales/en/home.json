@@ -1,10 +1,14 @@
 {
   "hero": {
-    "title": "Products fits your needs.",
-    "styledTitle": "your needs.",
-    "description": "I’m Rawand Abuhasneh, a frontend developer focused on building engaging, scalable interfaces.",
+    "title": "Looking for an",
+    "styledTitle": "Experience?.",
+    "playBtn": "Play Now",
+    "name": "I’m Rawand Abuhasneh,",
+    "scroll": "Hey, this is Roody. scroll down to start!",
+    "who": "Who Am I?",
+    "description": " a developer shaped by the world of client experiences -Games and Frontend-",
     "selectedWork": "See Selected Work",
-    "story":"See Achievements",
+    "story": "About me",
     "stat": "years making things"
   },
   "cta": {

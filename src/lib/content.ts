@@ -2,7 +2,6 @@ import { LayoutDashboard, Palette, Gauge } from "lucide-react";
 
 export const navLinks = [
   { to: "/projects", label: "projects" },
-  { to: "/achievements", label: "achievements" },
   { to: "/about", label: "about" },
 ];
 
@@ -19,10 +18,6 @@ export const profile = {
       label: "LinkedIn",
       href: "https://www.linkedin.com/in/rawand-abuhasneh-8406231aa?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
     },
-    {
-      label: "Games",
-      href: "https://drive.google.com/drive/folders/1mewtHxpwZO6hs5ItpFR8F4aiLJ_AcIMW?usp=sharing",
-    },
   ],
 };
 
@@ -34,38 +29,40 @@ export const about = {
 
 export const toolkit = [
   {
-    title: "about.toolkit.languages.title",
+    title: "about.toolkit.frontend.title",
     items: [
-      "about.toolkit.languages.cs",
-      "about.toolkit.languages.javascript",
-      "about.toolkit.languages.typescript",
+      "about.toolkit.frontend.html",
+      "about.toolkit.frontend.css",
+      "about.toolkit.frontend.javascript",
+      "about.toolkit.frontend.typescript",
+      "about.toolkit.frontend.react",
+      "about.toolkit.frontend.next",
     ],
   },
   {
-    title: "about.toolkit.frameworks.title",
+    title: "about.toolkit.ui.title",
     items: [
-      "about.toolkit.frameworks.react",
-      "about.toolkit.frameworks.next",
-      "about.toolkit.frameworks.tanstack",
-      "about.toolkit.frameworks.unity",
+      "about.toolkit.ui.tailwind",
+      "about.toolkit.ui.responsive",
+      "about.toolkit.ui.figma",
     ],
   },
   {
-    title: "about.toolkit.styling.title",
+    title: "about.toolkit.tools.title",
     items: [
-      "about.toolkit.styling.tailwind",
-      "about.toolkit.styling.architecture",
-      "about.toolkit.styling.designSystems",
-      "about.toolkit.styling.motion",
+      "about.toolkit.tools.git",
+      "about.toolkit.tools.github",
+      "about.toolkit.tools.rest",
+      "about.toolkit.tools.tanstack",
     ],
   },
   {
-    title: "about.toolkit.quality.title",
+    title: "about.toolkit.additional.title",
     items: [
-      "about.toolkit.quality.accessibility",
-      "about.toolkit.quality.performance",
-      "about.toolkit.quality.testing",
-      "about.toolkit.quality.git",
+      "about.toolkit.additional.cs",
+      "about.toolkit.additional.unity",
+      "about.toolkit.additional.bitrix",
+      "about.toolkit.additional.rpa",
     ],
   },
 ] as const;
@@ -132,12 +129,26 @@ export const experienceContent = {
   sectionTitle: "about.experience.title",
   sectionSubtitle: "about.experience.subtitle",
   button: "about.experience.button",
-  entries: Array.from({ length: 3 }, () => ({
-    period: "about.experience.period",
-    role: "about.experience.role",
-    team: "about.experience.team",
-    description: "about.experience.description",
-  })),
+  entries: [
+    {
+      period: "about.experience.entries.0.period",
+      role: "about.experience.entries.0.role",
+      team: "about.experience.entries.0.team",
+      description: "about.experience.entries.0.description",
+    },
+    {
+      period: "about.experience.entries.1.period",
+      role: "about.experience.entries.1.role",
+      team: "about.experience.entries.1.team",
+      description: "about.experience.entries.1.description",
+    },
+    {
+      period: "about.experience.entries.2.period",
+      role: "about.experience.entries.2.role",
+      team: "about.experience.entries.2.team",
+      description: "about.experience.entries.2.description",
+    },
+  ],
 };
 
 export const sideQuestCards = Array.from({ length: 4 }, () => ({
@@ -222,6 +233,7 @@ export const homeContent = {
   },
   hero: {
     title: "hero.title",
+    name: "hero.name",
     styledTitle: "hero.styledTitle",
     description: "hero.description",
     selectedWork: "hero.selectedWork",

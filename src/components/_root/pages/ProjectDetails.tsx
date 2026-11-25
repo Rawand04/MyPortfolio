@@ -44,14 +44,27 @@ const ProjectDetails = () => {
         {t(project.title)}
       </motion.h1>
       <p className="text-muted-foreground text-lg"> {t(project.description)}</p>
-      <Link to={project.liveSite} target="blank">
-        <Button>
-          {t("projectDetail.liveSite")}
-          {isArabic ? <ArrowUpLeft /> : <ArrowUpRight />}
-        </Button>
-      </Link>
+      {project.gitRepo ? (
+        <Link to={project.gitRepo} target="blank">
+          <Button>
+            {t("projectDetail.gitRepo")}
+            {isArabic ? <ArrowUpLeft /> : <ArrowUpRight />}
+          </Button>
+        </Link>
+      ) : (
+        <Link to={project.liveSite} target="blank">
+          <Button>
+            {t("projectDetail.liveSite")}
+            {isArabic ? <ArrowUpLeft /> : <ArrowUpRight />}
+          </Button>
+        </Link>
+      )}
 
-      <img src={project.src} alt={t(project.imageAlt)} className="rounded-xl mt-10"/>
+      <img
+        src={project.src}
+        alt={t(project.imageAlt)}
+        className="rounded-xl mt-10"
+      />
 
       <div className="grid grid-cols-6 gap-6 my-20 max-sm:grid-cols-1">
         <Highlights highlights={project.highlights} />

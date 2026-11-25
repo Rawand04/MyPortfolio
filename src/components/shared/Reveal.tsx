@@ -1,17 +1,27 @@
+import { useState } from "react";
 import { motion, type HTMLMotionProps } from "motion/react";
 
 type Props = HTMLMotionProps<"div">;
 
-const Reveal = ({ children, ...props }: Props) => (
-  <motion.div
-    initial={{ opacity: 0, y: -50 }}
-    whileInView={{ opacity: 1, y: 0 }}
-    viewport={{ once: true, amount: 0.15 }}
-    transition={{ duration: 0.6, ease: "easeOut" }}
-    {...props}
-  >
-    {children}
-  </motion.div>
-);
+const Reveal = ({ amount = 0.5, children, onAnimationComplete, ...props }: Props) => {
+  const [complete, setComplete] = useState(false);
+
+  return (
+    <motion.div
+      initial={{ opacity: 0, y: -50 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount }}
+      transition={{ duration: 0.2, ease: "easeOut" }}
+      data-reveal-complete={complete ? "true" : "false"}
+      onAnimationComplete={(definition) => {
+        setComplete(true);
+        onAnimationComplete?.(definition);
+      }}
+      {...props}
+    >
+      {children}
+    </motion.div>
+  );
+};
 
 export default Reveal;

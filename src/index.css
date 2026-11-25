@@ -3,6 +3,8 @@
 @import "shadcn/tailwind.css";
 @import "@fontsource-variable/geist";
 @import "@fontsource-variable/space-grotesk";
+@import "@fontsource/luckiest-guy";
+@import "@fontsource/handjet";
 
 @custom-variant dark (&:where(.dark, .dark *));
 
@@ -26,11 +28,23 @@
   font-style: normal;
 }
 
+@font-face {
+  font-family: "Pixeloidsans";
+  src: url("./assets/fonts/PIXELOIDSANS.TTF") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Pixeloidsans";
+  src: url("./assets/fonts/PIXELOIDSANS-BOLD.TTF") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+}
 
 @theme inline {
-  --font-display:
-    "Granadia", ui-sans-serif, system-ui, sans-serif;
-  --font-sans: "Granadia", sans-serif;
+  --font-display: "Pixeloidsans", cursive;
+  --font-sans: "Pixeloidsans", cursive;
 
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
@@ -73,20 +87,32 @@
   --font-heading: var(--font-sans);
 }
 
+.font-latin {
+  --font-display: "Pixeloidsans", sans-serif;
+  --font-sans: "Pixeloidsans", sans-serif;
+}
+
+.font-arabic {
+  --font-display: "Handjet", sans-serif;
+  --font-sans: "Handjet", sans-serif;
+}
+
 :root {
+  --s: 2; /*scale*/
+  --fw: calc(37px * var(--s)); /*frame width*/
+  --fh: calc(44px * var(--s)); /*frame height*/
   --radius: 0.625rem;
 
   /* Brand */
-  --blue: #4c428c;
-  /* --blue: #6aaed9; */
-  --purple: #4c428c;
-  --yellow: oklab(77.411% 0.04522 0.15533);
+  --blue: #08beaf;
+  --purple: #5b4fa3;
+  --yellow: #e86a00;
 
   --background: oklch(1 0 0);
-  --foreground: #000000;
+  --foreground: #16161d;
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.145 0 0);
-  --primary: #000000;
+  --primary: #16161d;
   --primary-foreground: oklch(0.985 0 0);
   --secondary: oklch(0.97 0 0);
   --secondary-foreground: oklch(0.205 0 0);
@@ -107,8 +133,8 @@
 
   --gradient-spectrum: linear-gradient(
     100deg,
-    var(--blue) 0%,
-    var(--purple) 55%,
+    var(--purple) 0%,
+    var(--blue) 55%,
     var(--yellow) 100%
   );
   --gradient-surface: linear-gradient(
@@ -125,17 +151,17 @@
 }
 
 .dark {
-  --blue: #9f95e4;
+  --blue: #00d8c6;
   /* --blue: #6aaed9; */
   --purple: #9f95e4;
-  --yellow: oklch(0.8 0.155 79.4);
+  --yellow: #ff7a00;
 
   --primary: oklch(0.922 0 0);
   --secondary: oklch(0.269 0 0);
   --highlight: var(--yellow);
   --background: oklch(0.145 0 0);
   --foreground: oklch(0.985 0 0);
-  --card: oklch(21.5% 0.026 262);
+  --card: #16161d;
   --card-foreground: oklch(0.985 0 0);
   --primary-foreground: oklch(0.205 0 0);
   --secondary-foreground: oklch(0.985 0 0);
@@ -242,7 +268,111 @@
   }
 }
 
+.roody {
+  width: var(--fw);
+  height: var(--fh);
+  background-repeat: no-repeat;
+  image-rendering: pixelated; /* keeps the pixels sharp */
+}
+
+/* display roody behind the button */
+.wrap {
+  position: relative;
+  display: inline-block;
+}
+
+
+/* idle walk wave frames  */
+.hijabi {
+  background-image: url(./assets/images/roody.png);
+  /* fits the sprite sheet exactly */
+  background-size: calc(var(--fw) * 8) calc(var(--fh) * 3);
+  /* moves in the sprite sheet to mutate the animation  */
+  animation: play 2.4s steps(8) infinite;
+}
+
+/* climbing frames  */
+.climb {
+  background-image: url("./assets/images/roody_climb.png");
+  background-size: calc(var(--fw) * 10) var(--fh);
+}
+
+.contact-mascot {
+  --s: 1;
+}
+
+.home-title-roody {
+  --s: 2;
+}
+
+
+.climb.play {
+  animation: climb 1.5s steps(9) forwards;
+}
+
+
+.roody-wave {
+  background-image: url(./assets/images/roody.png);
+  background-size: calc(var(--fw) * 8) calc(var(--fh) * 3);
+  background-position-y: calc(var(--fh) * -2);
+  animation: wave 0.9s steps(8) 1 forwards;
+}
+
+.land {
+  background-image: url(./assets/images/roody_land.png);
+  background-size: calc(var(--fw) * 8) var(--fh);
+}
+
+.land.fall {
+  animation:
+    fall 0.55s cubic-bezier(0.5, 0, 1, 0.7) forwards,
+    air 0.2s steps(2) infinite;
+}
+
+.land.hit {
+  animation: hit 0.75s steps(5) forwards;
+}
+
 /* ---------- Keyframes ---------- */
+@keyframes fall {
+  from {
+    transform: translateY(-230px);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+@keyframes air {
+  to {
+    background-position-x: calc(var(--fw) * -2);
+  }
+}
+@keyframes hit {
+  from {
+    background-position-x: calc(var(--fw) * -2);
+  }
+  to {
+    background-position-x: calc(var(--fw) * -7);
+  }
+}
+
+@keyframes play {
+  to {
+    background-position-x: calc(var(--fw) * -8);
+  }
+}
+
+@keyframes wave {
+  to {
+    background-position-x: calc(var(--fw) * -8);
+  }
+}
+
+@keyframes climb {
+  to {
+    background-position-x: calc(var(--fw) * -9);
+  }
+}
 
 @keyframes drift {
   0%,
@@ -255,6 +385,11 @@
   66% {
     transform: translate3d(-5%, 5%, 0) scale(0.95);
   }
+}
+
+.wrap button {
+  position: relative;
+  z-index: 2;
 }
 
 @keyframes float {

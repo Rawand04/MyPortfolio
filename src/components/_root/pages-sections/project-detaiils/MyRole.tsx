@@ -1,3 +1,4 @@
+import { Badge } from "@/components/ui/badge";
 import { projectDetailUI as content } from "@/lib/content";
 import { useTranslation } from "react-i18next";
 
@@ -26,9 +27,9 @@ const MyRole = ({ project }: MyRoleProps) => {
 
         <div className="flex flex-wrap gap-2">
           {project.stack.map((item) => (
-            <span key={item} className="font-semibold">
+            <Badge key={item} className="font-semibold">
               {item}
-            </span>
+            </Badge>
           ))}
         </div>
       </div>

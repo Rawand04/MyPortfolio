@@ -20,6 +20,7 @@ import { cn } from "cn";
 import { useTranslation } from "react-i18next";
 import { contactFormContent } from "@/lib/content";
 
+
 const formSchema = z.object({
   name: z
     .string()

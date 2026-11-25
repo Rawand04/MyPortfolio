@@ -15,7 +15,7 @@ const ThemeToggleBtn = () => {
       return next;
     });
   };
-  return <button onClick={toggleTheme} className="outline outline-muted-foreground rounded-full p-2 hover:outline-primary transition-all duration-400 hover:rotate-15">{isDark ? <Sun /> : <Moon />}</button>;
+  return <button onClick={toggleTheme} className=" w-10 h-10 outline outline-muted-foreground rounded-full p-2 hover:outline-primary transition-all duration-400 hover:rotate-15">{isDark ? <Sun /> : <Moon />}</button>;
 };
 
 export default ThemeToggleBtn;

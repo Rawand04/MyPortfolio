@@ -15,7 +15,7 @@ const MileStoneDate = ({ item, visible, align }: Props) => {
       )}
     >
       <p className="eyebrow">{t(item.chapter)}</p>
-      <p className="font-bold text-4xl font-display text-brand-blue md:text-7xl">{item.year}</p>
+      <p className="font-bold text-4xl font-display text-brand-yellow md:text-7xl">{item.year}</p>
       <p className="text-muted-foreground italic">“{t(item.takeaway)}”</p>
     </div>
   );

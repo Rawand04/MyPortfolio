@@ -13,6 +13,7 @@ export type TProject = {
   video: string;
 
   liveSite: string;
+  gitRepo: string;
 
   highlights: readonly string[];
 
@@ -20,7 +21,7 @@ export type TProject = {
 
   stack: readonly string[];
 
-  slot: "web" | "games" | "design";
+  slot: "project" | "contest";
 };
 
 export type TProjectCard = {

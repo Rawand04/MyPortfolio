@@ -6,6 +6,7 @@ import LanguageSwitchBtn from "../../shared/LanguageSwitchBtn";
 import { useTranslation } from "react-i18next";
 import { useEffect, useState } from "react";
 import { MenuIcon, X } from "lucide-react";
+import { Button } from "@/components/ui/button";
 
 const SiteHeader = () => {
   const navigate = useNavigate();
@@ -26,7 +27,7 @@ const SiteHeader = () => {
   const [openSideMenu, setOpenSideMenu] = useState(false);
 
   return (
-    <div className="sticky z-10 top-6 w-full ">
+    <div className="sticky z-1000 top-6 w-full ">
       <div
         className={`flex justify-between my-6 px-4 py-3 max-w-6xl ${
           scrolled ? "glass elevate-float" : "border border-transparent"
@@ -70,12 +71,11 @@ const SiteHeader = () => {
           {/* lang  */}
           <LanguageSwitchBtn />
           {/* contact  */}
-          <button
+          <Button
             onClick={() => navigate("/contact")}
-            className="rounded-full bg-foreground text-background px-4 py-2 hover:-translate-y-1 transition-all duration-400"
           >
             {t("navigation.contact")}
-          </button>
+          </Button>
 
           <button
             aria-label={t("navigation.openMenu", { defaultValue: "Open menu" })}

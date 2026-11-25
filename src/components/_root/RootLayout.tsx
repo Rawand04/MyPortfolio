@@ -9,12 +9,12 @@ const RootLayout = () => {
     <>
       <ScrollToTop />
       <Backdrop />
-      <SiteHeader />
-      <div className="max-w-6xl mx-auto max-md:m-5">
+      <div className="max-w-2xl lg:max-w-4xl xl:max-w-6xl mx-auto max-md:m-5">
+        <SiteHeader />
         <Outlet />
+        <hr className="max-w-6xl m-auto" />
+        <SiteFooter />
       </div>
-      <hr className="max-w-6xl m-auto" />
-      <SiteFooter />
     </>
   );
 };

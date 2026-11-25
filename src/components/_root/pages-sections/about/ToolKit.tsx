@@ -15,10 +15,7 @@ const ToolKit = () => {
 
       <div className="grid gap-4 grid-cols-1 md:grid-cols-2 lg:grid-cols-4 my-10">
         {toolkit.map((item) => (
-          <div
-            key={item.title}
-            className="border p-7 elevate-soft h-full rounded-4xl border-border bg-card glass"
-          >
+          <div key={item.title} className="p-7  h-full rounded-4xl  bg-card ">
             <p className="eyebrow mb-3">{t(item.title)}</p>
 
             <ul className="space-y-5">
@@ -27,7 +24,7 @@ const ToolKit = () => {
                   key={i}
                   className="text-foreground flex items-center gap-3 text-[15px]"
                 >
-                  <span className="h-1.5 w-1.5 rounded-full bg-spectrum" />
+                  <span className="h-1.5 w-1.5 rounded-full bg-brand-blue" />
                   {t(i)}
                 </li>
               ))}
