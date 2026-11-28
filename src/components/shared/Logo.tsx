@@ -16,7 +16,7 @@ const Logo = () => {
         <span className="absolute inset-0 bg-spectrum opacity-0 transition-opacity duration-500 group-hover:opacity-100 animate-gradient-pan" />
         <span className="relative">{t(`navigation.${profile.initials}`)}</span>
       </span>
-      <span className="hidden  text-[15px] font-semibold tracking-tight text-foreground sm:block">
+      <span className="hidden  text-[15px] font-semibold tracking-widest text-foreground sm:block">
         {t(`navigation.${profile.name}`)}{" "}
       </span>
     </Link>

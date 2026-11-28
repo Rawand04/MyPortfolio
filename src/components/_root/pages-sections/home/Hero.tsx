@@ -25,7 +25,7 @@ const Hero = () => {
     <Reveal className="flex m-auto items-start mt-[20%] leading-none max-sm:flex-col h-full">
       <div className="w-full items-center flex flex-col gap-10">
         <div className="relative">
-          <h1 className="text-[50px] lg:text-[76px] text-center leading-snug text-foreground font-semibold">
+          <h1 className="text-[50px] lg:text-[76px] text-center leading-snug tracking-wider text-foreground font-semibold">
             {t("hero.title")}
             <span className="text-brand-blue"> {t("hero.styledTitle")}</span>
           </h1>

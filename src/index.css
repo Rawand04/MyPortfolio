@@ -2,8 +2,6 @@
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
 @import "@fontsource-variable/geist";
-@import "@fontsource-variable/space-grotesk";
-@import "@fontsource/luckiest-guy";
 @import "@fontsource/handjet";
 
 @custom-variant dark (&:where(.dark, .dark *));
@@ -167,7 +165,7 @@
   --secondary: oklch(0.269 0 0);
   --highlight: var(--yellow);
   --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
+  --foreground: oklch(78.025% 0.00111 12.77);
   --card: #16161d;
   --card-foreground: oklch(0.985 0 0);
   --primary-foreground: oklch(0.205 0 0);
@@ -227,7 +225,7 @@
   h3,
   h4 {
     font-family: var(--font-display);
-    letter-spacing: -0.03em;
+    letter-spacing: 0.05em;
   }
 
   ::selection {
